@@ -1,13 +1,25 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css");
+
+
 *{
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+    font-family: sans-serif;
 }
 
 
 .padre{
     background-color: greenyellow;
-    height: 100vh;/* viewportheight, 100vh = 100% de la altura del viewport */
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    /* justify-content: space-between; */
+    align-items: center;
+    gap: 40px;
+    
+    /* viewportheight, 100vh = 100% de la altura del viewport */
 }
 .hijo{
     width: 200px;
@@ -20,10 +32,10 @@
     background-color: red;
 }
 .hijo-2{
-    background-color: rgb(98, 0, 255);
+    background-color: blue;
 }
 .hijo-3{
-    background-color: rgb(200, 255, 0);
+    background-color: rgb(97, 97, 5);
 }
 /* Flexbox
 Es una tecnologia de CSS que nos permite ajustar los elementos de la pantalla
@@ -31,4 +43,86 @@ Se basa en el principio fundamental de 'un padre ordenando a sus hijos´
 Es una tecnologia unidimensional:
 Los hijos se ordenan horizontalmente: ROW
 Los hijos se ordenan verticalmente: COLUMN
+
+Para activar felxbox sobre un padre simplemente debemos marcar en el padre que su display: flex;
+Al ser una flexbox tanto el elemento en si como sus hijos directos dejan de ser alcanzados por las reglas naturales del display (inline, inline-block, block)
+
+La flexbox por defecto tiene
+ flex.direction: en row
+ justify-content: start; 
+ aling-items: start;
+ gap: 0;
+
+ LAS PROPIEDADES DE FLEXBOX SOLO TIENE SENTIDO EN FLEXBOX
 */
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    background-color: black;
+    color: white;
+    padding: 0 16px;
+    font-family: sans-serif;
+    font-weight: 600;
+
+}
+
+nav{
+    display: flex;
+    gap: 15px;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+    font-weight: 200;
+}
+
+.bi-database{
+    
+    font-size: 24px;
+    color: #7b33ff;
+}
+.services{
+    background-color: rgb(94, 14, 168);
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.services h2{
+    color: white;
+    font-size: 32px;
+}
+
+
+
+.service-card{
+   /*  width: 296px; */
+    height: 324px;
+    background-color: rgb(37, 7, 65);
+    border-radius: 10px;
+    padding: 24px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.bi-arrow-right-short{
+    font-size: 24px;
+    transform: rotate(-45deg);
+
+}
+.service-card-header{
+    display: flex;
+    justify-content: space-between;
+}
+
+.services-card-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+}
