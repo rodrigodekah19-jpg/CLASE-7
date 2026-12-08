@@ -73,11 +73,25 @@ nav{
     display: flex;
     gap: 15px;
 }
+/* hover es un estado del elemento, representa cuando el usuario tiene su mouse encima del elemento */
+nav a:hover{
+    text-decoration: 1px solid white underline;
+   /*  font-size: 20px; */
+   transform: scale(1.1); 
+   background-color: rgb(92, 11, 81);
+   cursor: pointer;
+
+   transition: 0.3s ease;
+}
 
 a{
     color: white;
     text-decoration: none;
     font-weight: 200;
+    
+    padding: 10px 14px;
+    cursor: pointer;
+    
 }
 
 .bi-database{
@@ -109,6 +123,11 @@ a{
     display: flex;
     flex-direction: column;
     gap: 10px;
+    cursor: pointer;
+}
+
+.service-card:hover{
+    transform: scale(1.05);
 }
 .bi-arrow-right-short{
     font-size: 24px;
@@ -126,3 +145,9 @@ a{
     gap: 20px;
 
 }
+
+
+/* Las transcisiones sirven para que el cambio de valores de un punto ¨A¨ a un punto B sea mas suave
+ 
+
+*/
